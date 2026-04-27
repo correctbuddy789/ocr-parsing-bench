@@ -11,3 +11,5 @@ resumes/*
 !resumes/mock_resume.pdf
 !resumes/scrambled_resume.pdf
 .DS_Store
+app/static/uploads/*
+!app/static/uploads/.gitkeep
