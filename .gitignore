@@ -1,0 +1,13 @@
+.env
+venv/
+__pycache__/
+*.pyc
+flask.log
+app/results/*
+!app/results/.gitkeep
+results/*
+!results/.gitkeep
+resumes/*
+!resumes/mock_resume.pdf
+!resumes/scrambled_resume.pdf
+.DS_Store

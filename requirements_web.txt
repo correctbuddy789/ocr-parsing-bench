@@ -1,0 +1,8 @@
+Flask
+Werkzeug
+python-dotenv
+pydantic
+openai
+mistralai
+google-genai
+PyMuPDF
